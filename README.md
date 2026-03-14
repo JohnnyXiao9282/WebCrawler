@@ -1,6 +1,6 @@
 # WebCrawler
 
-Minimal C++ web crawler skeleton
+A web crawler app
 
 ## Requirements
 - libcurl
